@@ -1,7 +1,7 @@
-** Wiki **
+**Wiki** 
 
 * Home
 
-** Getting Started **
+**Getting Started**
 
 *
